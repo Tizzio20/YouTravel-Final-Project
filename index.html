@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>YouTravel</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #009688;
+  color: white;
+  padding: 30px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+header img {
+  width: 90px;
+  vertical-align: middle;
+  border-radius: 50%;
+}
+
+header h1 {
+  display: inline-block;
+  margin-left: 15px;
+  font-size: 2.8em;
+  vertical-align: middle;
+}
+
+/* Navbar */
+nav {
+  background-color: #e0f2f1;
+  padding: 15px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #00695c;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #004d40;
+  text-decoration: underline;
+}
+
+/* Sezioni */
+section {
+  display: none;
+  padding: 30px 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Tabelle e testi */
+h2 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Tabella */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 800px;
+}
+
+th, td {
+  border: 1px solid #009688;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #80cbc4;
+  color: white;
+}
+
+td {
+  background-color: #e0f2f1;
+}
+
+/* Immagini */
+.destinazioni {
+  width: 600px;
+  height: 491px;
+  max-width: 90%;
+  border-radius: 12px;
+  margin: 15px auto 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: block;
+}
+
+.caption {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Box informativo */
+.info-box {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 1px solid #009688;
+  border-radius: 10px;
+  background-color: #f0fdfd;
+  text-align: left;
+}
+
+/* Form */
+form {
+  margin-top: 20px;
+}
+
+input[type="text"], input[type="email"], textarea {
+  width: 80%;
+  max-width: 500px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #009688;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input[type="submit"] {
+  background-color: #009688;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #00796b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="https://i.postimg.cc/3wFYr1GB/You-Travel-Travel-Agency-Logo-Blues-and-Yellows.png" alt="Logo YouTravel">
+  <h1>YouTravel</h1>
+</header>
+
+<nav>
+  <a onclick="showSection('home')">Home</a>
+  <a onclick="showSection('roma')">Roma</a>
+  <a onclick="showSection('kyoto')">Kyoto</a>
+  <a onclick="showSection('sydney')">Sydney</a>
+  <a onclick="showSection('cusco')">Cusco</a>
+  <a onclick="showSection('parigi')">Parigi</a>
+  <a onclick="showSection('contatto')">Contattaci</a>
+</nav>
+
+<!-- Home -->
+<section id="home" class="active">
+  <h2>Benvenuti in YouTravel!</h2>
+  <p>Scopri con noi le mete più belle del mondo. Ti aiutiamo a pianificare esperienze indimenticabili e autentiche, alla scoperta delle culture e dei paesaggi più affascinanti del pianeta.</p>
+
+  <h2>Chi siamo</h2>
+  <p>Siamo un gruppo di appassionati di viaggi che vuole condividere il mondo con te. La nostra missione è ispirarti a scoprire nuovi luoghi e vivere esperienze uniche.</p>
+
+  <h2>Destinazioni consigliate</h2>
+  <table>
+    <tr><th>Paese</th><th>Città</th><th>Attrazione principale</th></tr>
+    <tr><td>Italia</td><td>Roma</td><td>Colosseo</td></tr>
+    <tr><td>Giappone</td><td>Kyoto</td><td>Templi storici</td></tr>
+    <tr><td>Australia</td><td>Sydney</td><td>Opera House</td></tr>
+    <tr><td>Perù</td><td>Cusco</td><td>Machu Picchu</td></tr>
+    <tr><td>Francia</td><td>Parigi</td><td>Torre Eiffel</td></tr>
+  </table>
+<!-- Recensioni dei viaggiatori -->
+<div style="max-width: 800px; margin: 40px auto 40px; text-align: left;">
+  <h2 style="margin-bottom: 20px;">Recensioni dei viaggiatori</h2>
+  <blockquote style="border-left: 4px solid #009688; padding-left: 15px; margin-bottom:15px;">
+    "Il viaggio a Roma con YouTravel è stato indimenticabile! Tutto organizzato alla perfezione." – Maria R.
+  </blockquote>
+  <blockquote style="border-left: 4px solid #009688; padding-left: 15px; margin-bottom:15px;">
+    "Kyoto è magica e la guida ci ha dato consigli fantastici. Consigliatissimo!" – Luca P.
+  </blockquote>
+  <blockquote style="border-left: 4px solid #009688; padding-left: 15px; margin-bottom:15px;">
+    "Sydney è splendida e ogni dettaglio del viaggio è stato curato." – Elena F.
+  </blockquote>
+</div>
+</section>
+
+<!-- ROMA -->
+<section id="roma">
+  <h2>Roma</h2>
+  <p>La capitale eterna, Roma è un museo a cielo aperto. Passeggia tra rovine millenarie, piazze pittoresche e fontane incantevoli.</p>
+
+  <img src="https://www.archeoroma.it/wp-content/uploads/tour-a-piedi-pantheon-piazza-navona-fontana-di-trevi.jpg" alt="Pantheon e Piazza Navona" class="destinazioni">
+  <p class="caption">Una passeggiata tra il Pantheon e Piazza Navona.</p>
+
+  <img src="https://www.archeoroma.it/wp-content/uploads/colosseo-roma-anfiteatro-flavio-740x491.jpg" alt="Colosseo Roma" class="destinazioni">
+  <p class="caption">Il maestoso Colosseo, simbolo della città eterna.</p>
+
+  <div class="info-box">
+    <p><strong>Orari voli tipici:</strong> 08:00 - 12:00 - 18:00</p>
+    <p><strong>Periodo migliore per viaggiare:</strong> Aprile - Giugno, Settembre - Ottobre</p>
+    <p><strong>Consigli pratici:</strong> Prenota i biglietti per musei e attrazioni principali in anticipo.</p>
+    <p><strong>Prezzi indicativi:</strong> Volo medio: 80-200€, Alloggio: 70-150€/notte</p>
+    <p><strong>Curiosità:</strong> Roma ospita oltre 900 chiese e 28 piazze storiche.</p>
+  </div>
+</section>
+
+<!-- KYOTO -->
+<section id="kyoto">
+  <h2>Kyoto</h2>
+  <p>Kyoto è la città dei templi e dei giardini zen. Scopri la cultura millenaria del Giappone e lasciati incantare dalla sua atmosfera spirituale.</p>
+
+  <img src="https://t3.ftcdn.net/jpg/02/65/23/70/360_F_265237090_Muthvb72m2POYFjyx7F5UCQLh9JdBtKN.jpg" alt="Tempio di Kyoto" class="destinazioni">
+  <p class="caption">Uno dei templi più antichi della città, immerso nella natura.</p>
+
+  <img src="https://media.istockphoto.com/id/1477515044/it/foto/kyoto-giappone-al-twilight-di-higashiyama.jpg?s=612x612&w=0&k=20&c=mH-N5rEcGgsO8cc6Aq4qhOgjPtidLPAZNhw78ArOrVs=" alt="Kyoto al tramonto" class="destinazioni">
+  <p class="caption">Il quartiere di Higashiyama al tramonto.</p>
+
+  <div class="info-box">
+    <p><strong>Orari voli tipici:</strong> 10:30 - 15:00 - 20:00</p>
+    <p><strong>Periodo migliore per viaggiare:</strong> Marzo-Aprile, Ottobre-Novembre</p>
+    <p><strong>Consigli pratici:</strong> Usa mezzi pubblici e cammina per esplorare i vicoli dei templi.</p>
+    <p><strong>Prezzi indicativi:</strong> Volo medio: 600-900€, Alloggio: 70-120€/notte</p>
+    <p><strong>Curiosità:</strong> Kyoto ha oltre 1.600 templi buddhisti e 400 santuari shintoisti.</p>
+  </div>
+</section>
+
+<!-- SYDNEY -->
+<section id="sydney">
+  <h2>Sydney</h2>
+  <p>Sydney combina modernità e natura. Goditi il porto, l’Opera House e le splendide spiagge dorate australiane.</p>
+
+  <img src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/553000/553956-sydney-harbour-bridge.jpg" alt="Sydney Harbour Bridge" class="destinazioni">
+  <p class="caption">Il celebre Harbour Bridge, simbolo di Sydney.</p>
+
+  <img src="https://allarremviaggio.com/wp-content/uploads/2020/11/sydney-opera-house.jpg" alt="Sydney Opera House" class="destinazioni">
+  <p class="caption">La spettacolare Opera House vista dal mare.</p>
+
+  <div class="info-box">
+    <p><strong>Orari voli tipici:</strong> 22:00 - 06:00 - 14:00</p>
+    <p><strong>Periodo migliore per viaggiare:</strong> Settembre - Novembre, Marzo - Maggio</p>
+    <p><strong>Consigli pratici:</strong> Porta abbigliamento leggero e crema solare.</p>
+    <p><strong>Prezzi indicativi:</strong> Volo medio: 800-1200€, Alloggio: 100-200€/notte</p>
+    <p><strong>Curiosità:</strong> L'Opera House è Patrimonio dell'Umanità UNESCO dal 2007.</p>
+  </div>
+</section>
+
+<!-- CUSCO -->
+<section id="cusco">
+  <h2>Cusco</h2>
+  <p>Cuore della civiltà Inca, Cusco è una città piena di fascino storico e spirituale.</p>
+
+  <img src="https://www.viaggio-centrosudamerica.com/wp-content/uploads/2019/08/Cusco-generale-bella.jpg" alt="Panorama Cusco" class="destinazioni">
+  <p class="caption">Vista panoramica sul centro storico di Cusco.</p>
+
+  <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/09/de/5f/59.jpg" alt="Cusco al tramonto" class="destinazioni">
+  <p class="caption">Il fascino delle stradine di Cusco al tramonto.</p>
+
+  <div class="info-box">
+    <p><strong>Orari voli tipici:</strong> 07:00 - 12:00 - 17:00</p>
+    <p><strong>Periodo migliore per viaggiare:</strong> Maggio - Settembre</p>
+    <p><strong>Consigli pratici:</strong> Abbigliamento a strati, giornate calde e notti fredde.</p>
+    <p><strong>Prezzi indicativi:</strong> Volo medio: 600-1000€, Alloggio: 50-120€/notte</p>
+    <p><strong>Curiosità:</strong> Cusco era la capitale dell'Impero Inca.</p>
+  </div>
+</section>
+
+<!-- PARIGI -->
+<section id="parigi">
+  <h2>Parigi</h2>
+  <p>La città dell’amore, dell’arte e della luce. Passeggia lungo la Senna, visita il Louvre e ammira la Torre Eiffel illuminata.</p>
+
+  <img src="https://media.istockphoto.com/id/1145422105/it/foto/vista-aerea-della-torre-eiffel-parigi.jpg?s=612x612&w=0&k=20&c=QUDPLrNS4f6Flu_vzNReALOZqudtGwbmddxIFLrDfMk=" alt="Torre Eiffel vista aerea" class="destinazioni">
+  <p class="caption">Vista aerea della Torre Eiffel e del cuore di Parigi.</p>
+
+  <img src="https://www.france-voyage.com/visuals/photos/arco-trionfo-36075_w400.webp" alt="Arco di Trionfo Parigi" class="destinazioni">
+  <p class="caption">L’imponente Arco di Trionfo sugli Champs-Élysées.</p>
+
+  <div class="info-box">
+    <p><strong>Orari voli tipici:</strong> 08:00 - 13:00 - 18:00</p>
+    <p><strong>Periodo migliore per viaggiare:</strong> Aprile - Giugno, Settembre - Ottobre</p>
+    <p><strong>Consigli pratici:</strong> Acquista biglietti dei musei in anticipo.</p>
+    <p><strong>Prezzi indicativi:</strong> Volo medio: 150-350€, Alloggio: 90-180€/notte</p>
+    <p><strong>Curiosità:</strong> La Torre Eiffel è visitata da oltre 7 milioni di turisti ogni anno.</p>
+  </div>
+</section>
+
+<!-- CONTATTO -->
+<section id="contatto">
+  <h2>Contattaci</h2>
+  <p>Hai domande o vuoi ricevere informazioni sulle nostre destinazioni? Compila il modulo qui sotto.</p>
+
+  <form action="#" method="post">
+    <input type="text" id="nome" name="nome" placeholder="Il tuo nome" required><br>
+    <input type="email" id="email" name="email" placeholder="La tua email" required><br>
+    <textarea id="messaggio" name="messaggio" rows="4" placeholder="Scrivi qui il tuo messaggio..." required></textarea><br>
+    <input type="submit" value="Invia">
+  </form>
+</section>
+
+<script>
+function showSection(id) {
+  const sections = document.querySelectorAll('section');
+  sections.forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
